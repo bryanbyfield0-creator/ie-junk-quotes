@@ -68,6 +68,8 @@ S_VIC=("City of Victorville: Bulky item disposal","https://www.victorvilleca.gov
 S_LL=("City of Loma Linda: Bulky item pickup","https://www.lomalinda-ca.gov/services/trash___recycling/bulky_item_pickup")
 S_GT=("City of Grand Terrace: Trash, recycling & sewer services","https://www.grandterrace-ca.gov/departments/public_works/trash_recycling")
 S_TEM=("City of Temecula: Trash & Recycling / Bulk Item Collection","https://temeculaca.gov/747/Trash-Recycling")
+S_MUR=("City of Murrieta: Residential Services / Bulky Item Pickup","https://www.murrietaca.gov/324/Residential-Services")
+S_MUR2=("City of Murrieta: Special Services (Cleanup Events & ABOP)","https://www.murrietaca.gov/329/Special-Services")
 S_BBM=("Bye Bye Mattress (Mattress Recycling Council): California","https://byebyemattress.com/california/")
 S_BBMFAQ=("Bye Bye Mattress: Retailer pick-up FAQ","https://byebyemattress.com/california/ca-faqs/")
 S_SBHHW=("San Bernardino County Fire: Household hazardous waste","https://sbcfire.org/hhw/")
@@ -217,10 +219,18 @@ CITIES = {
  "Temecula sits in southern Riverside County at the Temecula Valley wine country, with neighborhoods from Old Town and the Promenade area out to Redhawk, Pechanga Parkway, and larger hillside lots toward Wine Country. Garage cleanouts, furniture and appliance haul-away, move-out cleanouts, and patio or hot tub removal are common requests.",
  [("Two free bulky pickups a year", '''<p>The City of Temecula contracts with CR&amp;R Inc. for residential trash and recycling. According to the city, Temecula residents get <strong>two free bulky-item pickups per year</strong> when scheduled in advance with CR&amp;R (800-755-8112, 8 a.m. to 5 p.m.). If you have a full garage cleanout, need items carried out from inside the house, or can't wait for a scheduled curbside slot, a local junk hauler can take the whole load in one visit.</p>'''),
   ("HOA neighborhoods and larger lots", '''<p>Many Temecula subdivisions have HOA rules against leaving bulky items at the curb ahead of pickup day, while larger Wine Country and hillside parcels often collect patio furniture, fencing, green waste, and old sheds. Mention stairs, gate codes, or long driveways in your request so providers can quote accurately.</p>'''+RCHHW_P)],
- ["Corona","Moreno Valley","Riverside"],
+ ["Murrieta","Corona","Moreno Valley","Riverside"],
  [("Does Temecula offer free bulky item pickup?","Yes. The City of Temecula says residents get two free bulky-item pickups per year through CR&R when scheduled in advance."),
   ("What if I have hazardous waste in Temecula?","Paint, chemicals, motor oil, batteries, and similar household hazardous waste can't go in regular junk loads. Riverside County runs free HHW facilities and collection events for county residents.")],
  [S_TEM,S_RCHHW], ("CR&R","2 per year","see city page")),
+"murrieta": C_("Murrieta","Riverside",
+ "Murrieta sits in southwestern Riverside County just north of Temecula along the I-15 and I-215 split, with neighborhoods from Historic Downtown Murrieta and Los Alamos to Bear Creek, Greer Ranch, and Murrieta Hot Springs. Garage cleanouts, furniture and appliance removal, move-out cleanouts, and yard or patio debris hauling are common requests.",
+ [("Two free bulky pickups a year", '''<p>The City of Murrieta contracts with Waste Management for residential trash and recycling. According to the city, Murrieta residents get <strong>two free bulky item pickups per year</strong> when scheduled with Waste Management at least 24 hours before their regular collection day (866-909-4458; size and amount limits apply). Murrieta also hosts free Spring and Fall community cleanup drop-off events at the City Hall Rear Parking Lot. If you need items carried out from inside the house, have a full garage or estate cleanout, or don't want to wait for a scheduled slot, a local junk hauler can clear it in one trip.</p>'''),
+  ("HOA communities and local ABOP drop-off", '''<p>Many Murrieta subdivisions have HOA rules against leaving bulky items at the curb ahead of pickup day, so let providers know about gate codes, stairs, or long driveways when requesting quotes. For antifreeze, batteries, used motor oil, and latex paint, Riverside County operates a free Saturday ABOP drop-off center right in Murrieta at 25315 Jefferson Avenue (9 a.m. to 2 p.m.).</p>'''+RCHHW_P)],
+ ["Temecula","Corona","Moreno Valley","Riverside"],
+ [("Does Murrieta offer free bulky item pickup?","Yes. The City of Murrieta says residents are entitled to two free bulky item pickups per year through Waste Management when scheduled at least 24 hours in advance."),
+  ("Where can I drop off paint, oil, or batteries in Murrieta?","Riverside County runs a free Saturday ABOP drop-off center at 25315 Jefferson Avenue in Murrieta (9 a.m. to 2 p.m.) for antifreeze, batteries, used oil, and latex paint, plus county HHW events for other hazardous materials.")],
+ [S_MUR,S_MUR2,S_RCHHW], ("Waste Management","2 per year","size/amount limit")),
 }
 for k,v in CITIES.items():
     assert v["name"].lower().replace(" ","-")==k, k
@@ -234,7 +244,7 @@ def CITY_FAQ_COMMON(c):
     return [(f"How much does junk removal cost in {c['name']}?", f"Pricing mostly depends on how much truck space your items take, plus heavy materials, stairs or long carries, and disposal fees. Compare a few quotes from {c['name']}-area providers. See our <a href=\"../guides/junk-removal-cost-factors.html\">cost factors guide</a>.")]
 
 HOME_TITLE = "Junk Removal Quotes | San Bernardino, Riverside & IE | IE Junk Quotes"
-HOME_DESC = "Free junk removal quotes for furniture, appliances, cleanouts, yard waste, debris, and hot tubs in 19 Inland Empire cities, plus guides to free city bulky pickup."
+HOME_DESC = "Free junk removal quotes for furniture, appliances, cleanouts, yard waste, debris, and hot tubs in 20 Inland Empire cities, plus guides to free city bulky pickup."
 HERO_HTML = '''<h1>Junk removal and cleanout quotes in the Inland Empire</h1>
 <p>Tell us what needs to go, once, and we'll connect you with local junk removal providers in San Bernardino, Fontana, Riverside, Redlands, and nearby cities. It's free, and you don't have to hire anyone.</p>
 <ul class="checks"><li>One short request, free quotes from local haulers</li><li>Furniture, appliances, cleanouts, yard waste, debris</li><li>No cost and no obligation to hire</li></ul>'''
@@ -258,8 +268,8 @@ SERVICES_H1 = "Junk removal services in the Inland Empire"
 SERVICES_INTRO = "These are the jobs people ask about most. Send one request, and local providers can quote it."
 SERVICES_NOTE = "Prices depend on how much there is, what it is, how hard it is to reach, and disposal fees. The only reliable number is a written quote from a provider who has seen the items or clear photos of them."
 SERVICES_EXTRA = '''<h2>Not sure what can go?</h2><p>Most providers take furniture, appliances, electronics, mattresses, boxes, yard waste, and construction leftovers. Hazardous materials usually need to go through your county's program instead. See our <a href="guides/household-hazardous-waste-disposal-inland-empire.html">hazardous waste guide</a>, plus our guides to <a href="guides/old-mattress-disposal-riverside-county.html">mattress disposal</a> and <a href="guides/hot-tub-removal-guide.html">hot tub removal</a>.</p>'''
-AREAS_TITLE = "Junk Removal Service Areas: 19 Inland Empire Cities | IE Junk Quotes"
-AREAS_DESC = "Junk removal quotes in 19 Inland Empire cities, including San Bernardino, Riverside, Fontana, Ontario, Corona, Moreno Valley, Redlands, and Rancho Cucamonga."
+AREAS_TITLE = "Junk Removal Service Areas: 20 Inland Empire Cities | IE Junk Quotes"
+AREAS_DESC = "Junk removal quotes in 20 Inland Empire cities, including San Bernardino, Riverside, Fontana, Ontario, Corona, Moreno Valley, Redlands, and Rancho Cucamonga."
 GUIDES_TITLE = "Junk Disposal Guides for Inland Empire Residents | IE Junk Quotes"
 GUIDES_DESC = "Sourced guides on free city bulky-item pickup, mattress disposal, hot tub removal, hazardous waste drop-off, junk removal costs, and estate cleanouts."
 GUIDES_INTRO = "Practical, sourced answers about getting rid of stuff in the Inland Empire, including the free options many people don't know about."
