@@ -4,7 +4,6 @@ BRAND = "Inland Empire Junk Removal Quotes"
 SHORT_BRAND = "IE Junk Quotes"
 EMOJI = "🚛"
 EMAIL = "bryanbyfield0@gmail.com"
-PHONE = "909-361-0443"
 # FormSubmit endpoint. Plain email until activated; then swap in the hashed alias FormSubmit provides.
 FORM_ACTION = "https://formsubmit.co/f205ca1265cc5630d4c6253a9913f917"
 FORM_SUBJECT = "New junk removal quote request"
