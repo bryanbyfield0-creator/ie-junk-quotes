@@ -70,6 +70,7 @@ S_GT=("City of Grand Terrace: Trash, recycling & sewer services","https://www.gr
 S_TEM=("City of Temecula: Trash & Recycling / Bulk Item Collection","https://temeculaca.gov/747/Trash-Recycling")
 S_MUR=("City of Murrieta: Residential Services / Bulky Item Pickup","https://www.murrietaca.gov/324/Residential-Services")
 S_MUR2=("City of Murrieta: Special Services (Cleanup Events & ABOP)","https://www.murrietaca.gov/329/Special-Services")
+S_MEN=("City of Menifee: Residential Waste Services","https://www.cityofmenifee.us/923/Residential-Waste-Services")
 S_BBM=("Bye Bye Mattress (Mattress Recycling Council): California","https://byebyemattress.com/california/")
 S_BBMFAQ=("Bye Bye Mattress: Retailer pick-up FAQ","https://byebyemattress.com/california/ca-faqs/")
 S_SBHHW=("San Bernardino County Fire: Household hazardous waste","https://sbcfire.org/hhw/")
@@ -231,6 +232,14 @@ CITIES = {
  [("Does Murrieta offer free bulky item pickup?","Yes. The City of Murrieta says residents are entitled to two free bulky item pickups per year through Waste Management when scheduled at least 24 hours in advance."),
   ("Where can I drop off paint, oil, or batteries in Murrieta?","Riverside County runs a free Saturday ABOP drop-off center at 25315 Jefferson Avenue in Murrieta (9 a.m. to 2 p.m.) for antifreeze, batteries, used oil, and latex paint, plus county HHW events for other hazardous materials.")],
  [S_MUR,S_MUR2,S_RCHHW], ("Waste Management","2 per year","size/amount limit")),
+"menifee": C_('Menifee',
+ 'Riverside',
+ 'Menifee is a city in southwestern Riverside County, north of Murrieta and south of Perris. You can use this site to request junk removal quotes for furniture, appliances, household cleanouts, yard waste, or construction debris at a Menifee property.',
+ [('Preparing for a Menifee cleanout', '<p>Separate what you want to keep, donate, recycle, and discard before requesting quotes. List the items you need removed and mention where they are located, such as inside the house, in a garage, or in a backyard. Include any stairs, narrow gates, or other access details so providers can prepare an accurate quote.</p>'), ('Checking disposal options in Menifee', '<p>The City of Menifee publishes information about residential waste services, including bulky item disposal. Check the city\'s current guidance for eligibility, accepted items, and scheduling. If you need help with a larger cleanout or with moving items out of your home or yard, you can request quotes from independent junk removal providers.</p><p>Set aside paint, chemicals, motor oil, batteries, and other household hazardous waste, and mention these materials when asking about disposal. See our <a href="../guides/household-hazardous-waste-disposal-inland-empire.html">hazardous waste guide</a> for more information.</p>')],
+ ['Murrieta', 'Temecula', 'Moreno Valley', 'Riverside'],
+ [('How do I request a junk removal quote in Menifee?', 'Send a request through our contact form, select Menifee as your city, and describe the items you need removed along with any access details.'), ("Where can I find Menifee's current disposal rules?", "Visit the City of Menifee's residential waste services page, linked below, for current information about bulky items and other residential waste services.")],
+ [S_MEN,S_RCHHW],
+ ('see city page', 'see city page', 'see city page')),
 }
 for k,v in CITIES.items():
     assert v["name"].lower().replace(" ","-")==k, k
@@ -244,7 +253,7 @@ def CITY_FAQ_COMMON(c):
     return [(f"How much does junk removal cost in {c['name']}?", f"Pricing mostly depends on how much truck space your items take, plus heavy materials, stairs or long carries, and disposal fees. Compare a few quotes from {c['name']}-area providers. See our <a href=\"../guides/junk-removal-cost-factors.html\">cost factors guide</a>.")]
 
 HOME_TITLE = "Junk Removal Quotes | San Bernardino, Riverside & IE | IE Junk Quotes"
-HOME_DESC = "Free junk removal quotes for furniture, appliances, cleanouts, yard waste, debris, and hot tubs in 20 Inland Empire cities, plus guides to free city bulky pickup."
+HOME_DESC = "Free junk removal quotes for furniture, appliances, cleanouts, yard waste, debris, and hot tubs in 21 Inland Empire cities, plus guides to free city bulky pickup."
 HERO_HTML = '''<h1>Junk removal and cleanout quotes in the Inland Empire</h1>
 <p>Tell us what needs to go, once, and we'll connect you with local junk removal providers in San Bernardino, Fontana, Riverside, Redlands, and nearby cities. It's free, and you don't have to hire anyone.</p>
 <ul class="checks"><li>One short request, free quotes from local haulers</li><li>Furniture, appliances, cleanouts, yard waste, debris</li><li>No cost and no obligation to hire</li></ul>'''
@@ -268,8 +277,8 @@ SERVICES_H1 = "Junk removal services in the Inland Empire"
 SERVICES_INTRO = "These are the jobs people ask about most. Send one request, and local providers can quote it."
 SERVICES_NOTE = "Prices depend on how much there is, what it is, how hard it is to reach, and disposal fees. The only reliable number is a written quote from a provider who has seen the items or clear photos of them."
 SERVICES_EXTRA = '''<h2>Not sure what can go?</h2><p>Most providers take furniture, appliances, electronics, mattresses, boxes, yard waste, and construction leftovers. Hazardous materials usually need to go through your county's program instead. See our <a href="guides/household-hazardous-waste-disposal-inland-empire.html">hazardous waste guide</a>, plus our guides to <a href="guides/old-mattress-disposal-riverside-county.html">mattress disposal</a> and <a href="guides/hot-tub-removal-guide.html">hot tub removal</a>.</p>'''
-AREAS_TITLE = "Junk Removal Service Areas: 20 Inland Empire Cities | IE Junk Quotes"
-AREAS_DESC = "Junk removal quotes in 20 Inland Empire cities, including San Bernardino, Riverside, Fontana, Ontario, Corona, Moreno Valley, Redlands, and Rancho Cucamonga."
+AREAS_TITLE = "Junk Removal Service Areas: 21 Inland Empire Cities | IE Junk Quotes"
+AREAS_DESC = "Junk removal quotes in 21 Inland Empire cities, including San Bernardino, Riverside, Fontana, Ontario, Corona, Moreno Valley, Redlands, and Rancho Cucamonga."
 GUIDES_TITLE = "Junk Disposal Guides for Inland Empire Residents | IE Junk Quotes"
 GUIDES_DESC = "Sourced guides on free city bulky-item pickup, mattress disposal, hot tub removal, hazardous waste drop-off, junk removal costs, and estate cleanouts."
 GUIDES_INTRO = "Practical, sourced answers about getting rid of stuff in the Inland Empire, including the free options many people don't know about."
