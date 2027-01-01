@@ -247,6 +247,14 @@ CITIES = {
  [["How do I request a junk removal quote in Perris?","Send a request through our contact form, select Perris as your city, and describe the items you need removed along with any access details."],["Where can I find Perris's current disposal rules?","Visit the official City of Perris website, linked below, for current information about local waste services."]],
  [("City of Perris", "https://www.cityofperris.org"), S_RCHHW],
  ["see city page","see city page","see city page"]),
+"lake-elsinore": C_("Lake Elsinore",
+ "Riverside",
+ "Lake Elsinore is a city in southwestern Riverside County, situated around the lake of the same name along Interstate 15, between Corona and Murrieta. You can use this site to request junk removal quotes for furniture, appliances, household cleanouts, yard waste, or construction debris at a Lake Elsinore property.",
+ [["Planning a cleanout on a Lake Elsinore property","<p>Whether you are clearing out a house, a garage, a rental property, or a patio, make a list of everything you want taken away. If you have outdoor items such as patio furniture, broken equipment, or leftover material from a renovation, include them in the same request. Take photos and note the gate width, driveway parking, stairs, and the distance from the items to the street so providers understand the job before arriving.</p>"],["Checking disposal options in Lake Elsinore","<p>Before arranging a pickup, check the official City of Lake Elsinore website for current information about local waste services, including bulky items and green waste. If you are unsure whether your address is inside the city limits, include the full address when checking so you can reach the appropriate service provider.</p><p>Keep paint, chemicals, motor oil, batteries, and other household hazardous waste separate from ordinary junk, and mention them when requesting quotes. See our <a href=\"../guides/household-hazardous-waste-disposal-inland-empire.html\">hazardous waste guide</a> for more information.</p>"]],
+ ["Menifee","Perris","Murrieta","Corona"],
+ [["How do I request a junk removal quote in Lake Elsinore?","Send a request through our contact form, select Lake Elsinore as your city, and describe the items you need removed along with any access details."],["Where can I find Lake Elsinore's current disposal rules?","Visit the official City of Lake Elsinore website, linked below, for current information about local waste services."]],
+ [("City of Lake Elsinore", "https://www.lake-elsinore.org"), S_RCHHW],
+ ["see city page","see city page","see city page"]),
 }
 for k,v in CITIES.items():
     assert v["name"].lower().replace(" ","-")==k, k
